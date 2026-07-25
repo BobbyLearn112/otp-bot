@@ -1,0 +1,3 @@
+[submodule "otp-bot"]
+	path = otp-bot
+	url = https://github.com/Oriyomi12/otp-bot.git
